@@ -1,3 +1,4 @@
 Welcome to the Adapative-Controller-under-the-single-Neural-Mass-Model wiki!
-# Adaptive Controller
-![](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/model.JPG)
+# Adaptive Controller[[1]](https://ieeexplore.ieee.org/abstract/document/7869402/)[[2]](https://www.sciencedirect.com/science/article/abs/pii/S0967066115000702?via%3Dihub)
+The Adaptive Controller could compsensate slow
+
