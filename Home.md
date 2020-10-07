@@ -1,5 +1,5 @@
 Welcome to the Adapative Controller under the single Neural Mass Model! The Adaptive Controller could compsensate slow time-varying system parameters.
-# Adaptive Controller[[1]](https://ieeexplore.ieee.org/abstract/document/7869402/)[[2]](https://www.sciencedirect.com/science/article/abs/pii/S0967066115000702?via%3Dihub)
+# Adaptive Controller Design[[1]](https://ieeexplore.ieee.org/abstract/document/7869402/)[[2]](https://www.sciencedirect.com/science/article/abs/pii/S0967066115000702?via%3Dihub)
 ## The mathematics model of plant
 The name of the plant is neural mass model (NMM) crated by Ben H. Jansen, Vincent G. Rit[[3]](https://link.springer.com/article/10.1007/BF00199471) in 1995 (maybe earlier). Under different special parameters, the plant could generate a similar brain electroencephalograms (EEG) data signals and EEG signals of different rhythms. The expression of the plant is equation(1).
 
@@ -36,3 +36,12 @@ Lemma 1 (the Lyapunov-like Lemma (Barbalat’s Lemma)[[4]](https://books.google.
 ![lemma](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/lemma.png)
 
 In fact, eqaution satisfies the Lemma1. It can be a conclusion that the system is asymptotically stable with the designed control law.
+
+# Simulation Introduction
+The block connection diagram is show in figue 1, and the Adaptive controller subsystem is show in figure 2.
+
+![figure 1](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/top_model.png)    figure 1
+
+![figure 2](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/adaptive.png)    figure 2
+
+In figure 
