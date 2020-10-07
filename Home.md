@@ -44,4 +44,4 @@ The block connection diagram is show in figue 1, and the Adaptive controller sub
 
 ![figure 2](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/adaptive.png)    figure 2
 
-In figure 
+In figure 1, the block `goto` of the Controller gain Pane is used to control the simulation style achieved by stateflow. The subsystems `Param` and `Show` are respectively the intermediate calculation of controller and scope of observed signals. The annotation `code generation` is a link for starting code generation. In figure 2, Blocks mainly express the equation 3.
