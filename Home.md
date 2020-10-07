@@ -5,4 +5,7 @@ The name of the plant is neural mass model (NMM) crated by Ben H. Jansen, Vincen
 
 ![equation 1](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/model.PNG)    (1)
 
+where u^n is input of the plant. The reference [[3]](https://link.springer.com/article/10.1007/BF00199471) in 1995 (maybe earlier) would show more detail about the plant.
+
+
 
