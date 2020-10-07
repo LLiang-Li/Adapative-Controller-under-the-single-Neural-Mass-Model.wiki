@@ -16,8 +16,9 @@ where e equals y_d-y and delta equals x_d-x_4+x_6. The variable x_4 is auxiliary
 
 The control law can express:
 
+![equation 3](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/controllaw.PNG)
 
-
+where k_i (i=1, 3) is controller gain and grate 0.
 
 
 
