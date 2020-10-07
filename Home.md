@@ -7,5 +7,10 @@ The name of the plant is neural mass model (NMM) crated by Ben H. Jansen, Vincen
 
 where u^n is input of the plant. The reference [[3]](https://link.springer.com/article/10.1007/BF00199471) in 1995 (maybe earlier) would show more detail about the plant.
 
+## Closed-loop scheme and control law
+The closed-loop structure can express:
+
+
+
 
 
