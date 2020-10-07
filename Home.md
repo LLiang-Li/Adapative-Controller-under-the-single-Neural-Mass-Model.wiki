@@ -10,6 +10,13 @@ where u^n is input of the plant. The reference [[3]](https://link.springer.com/a
 ## Closed-loop scheme and control law
 The closed-loop structure can express:
 
+![equation 2](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/closeedloop.PNG)    (2)
+
+where e equals y_d-y and delta equals x_d-x_4+x_6. The variable x_4 is auxiliary variable.
+
+The control law can express:
+
+
 
 
 
