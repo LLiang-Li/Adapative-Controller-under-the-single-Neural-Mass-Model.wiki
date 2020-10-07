@@ -20,5 +20,16 @@ The control law can express:
 
 where k_i (i=1, 3) is controller gain and grate 0.
 
+## Stability analysis
+To guarantee the stability of the closed-loop feedback system and the tracking error e and δ will approach zero as time goes to infinity, a detailed Lyapunov candidate function,V , is defined as:
 
+    (3)
+
+Equations (1) and (2) are substituted into The derivative of equation (3) with respect to time and the result is simplified. The derivate of the candidate Lyapunov function becomes
+
+    (4)
+
+It is a conclusion from equations (3) and (4) that V is positive definite and radially unbounded while the derivate of V is negative semi-definite. As a result, all signals in NAMINO system are bounded.
+
+Lemma 1 (the Lyapunov-like Lemma (Barbalat’s Lemma)
 
