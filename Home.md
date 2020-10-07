@@ -3,6 +3,6 @@ Welcome to the Adapative Controller under the single Neural Mass Model! The Adap
 ## The mathematics model of plant
 The name of the plant is neural mass model (NMM) crated by Ben H. Jansen, Vincent G. Rit[[3]](https://link.springer.com/article/10.1007/BF00199471) in 1995 (maybe earlier). Under different special parameters, the plant could generate a similar brain electroencephalograms (EEG) data signals and EEG signals of different rhythms. The expression of the plant is equation(1).
 
-![equation 1](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/model.JPG)    (1)
+![equation 1](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/model.PNG)    (1)
 
 
