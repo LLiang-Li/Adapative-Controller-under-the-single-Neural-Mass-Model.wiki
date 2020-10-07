@@ -47,15 +47,6 @@ The block connection diagram is show in figue 1, and the Adaptive controller sub
 In figure 1, the block `goto` of the Controller gain Pane is used to control the simulation style achieved by stateflow. The subsystems `Param` and `Show` are respectively the intermediate calculation of controller and scope of observed signals. The annotation `code generation` is a link for starting code generation. In figure 2, Blocks mainly express the equation 3. Otherwise, the additional fearture are explored by yourself.
 
 # Simulation Result
-The block connection diagram is show in figue 1, and the Adaptive controller subsystem is show in figure 2.
-
-![figure 1](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/top_model.png)    figure 1
-
-![figure 2](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/adaptive.png)    figure 2
-
-In figure 1, the block `goto` of the Controller gain Pane is used to control the simulation style achieved by stateflow. The subsystems `Param` and `Show` are respectively the intermediate calculation of controller and scope of observed signals. The annotation `code generation` is a link for starting code generation. In figure 2, Blocks mainly express the equation 3. Otherwise, the additional fearture are explored by yourself.
-
-# Simulation Result
 The simulation result is shown in figure 3. The similation condition is that the parameter is slow time-varying. In figure 3, there are three subfigures which are estimated curves, output curve, tracking error curve and controller output (`u` in equation (1)). It could show that the tracking error is very small, the slow time-varying could be compensated quickly and the controller output is acceptive. Under the same condition, the PID can't obtain among result (You could have a try).
 
 ![figure 3](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/simulationresult.PNG)    figure 3
