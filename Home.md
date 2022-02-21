@@ -51,7 +51,7 @@ The simulation result is shown in figure 3. The similation condition is that the
 
 ![figure 3](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/simulationresult.PNG)    figure 3
 
-# Future
-For the modulation of the plant, there are many schemes, example for fuzzy, sliding mode, bang-bang, model predictive control and so on. The other controller scheme isn't is a question of if, only when. And the controller subsystem may be figure 4. The simulink is shown in Bilibili.
+# [Future](https://www.bilibili.com/video/BV1c34y1d7b5?spm_id_from=333.999.0.0)
+For the modulation of the plant, there are many schemes, example for fuzzy, sliding mode, bang-bang, model predictive control and so on. The other controller scheme isn't is a question of if, only when. And the controller subsystem may be figure 4. The simulink is shown in [Bilibili](https://www.bilibili.com/video/BV1c34y1d7b5?spm_id_from=333.999.0.0).
 
 ![figure 4](https://github.com/LLiang-Li/Adapative-Controller-under-the-single-Neural-Mass-Model/blob/main/image/futureControllers.png)    figure 4
